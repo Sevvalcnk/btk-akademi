@@ -1,0 +1,32 @@
+﻿@model odev2.Models.BtkAkademi
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Kayıt Başarılı</title>
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="card text-center">
+            <div class="card-header">
+                Başvuru Sonucu
+            </div>
+            <div class="card-body">
+                <h5 class="card-title text-success">Kayıt Oluşturuldu!</h5>
+                <p class="card-text">
+                    Sayın <strong>@Model.FirstName @Model.LastName</strong>,
+                </p>
+                <p>
+                    <strong>@Model.SelectedCourse</strong> kursuna başvurunuz başarıyla alınmıştır.
+                </p>
+                <a asp-action="Index" class="btn btn-primary">Kurs Listesine Dön</a>
+            </div>
+            <div class="card-footer text-muted">
+                Başvuru Tarihi: @DateTime.Now.ToString("dd.MM.yyyy")
+            </div>
+        </div>
+    </div>
+</body>
+</html>
